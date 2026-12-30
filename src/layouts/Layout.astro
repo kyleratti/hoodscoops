@@ -1,7 +1,6 @@
 ---
 import Navigation from "../components/Navigation/Navigation.astro";
 import { Image } from "astro:assets";
-import logoImage from "./img/logo.svg";
 import logoImageNoText from "./img/logo-icononly.svg";
 import "@/styles/global.css";
 
@@ -57,7 +56,7 @@ const { title, metaTags } = Astro.props;
 		<meta name="generator" content={Astro.generator} />
 		<title>{title} - hoodscoops</title>
 	</head>
-	<body class="bg-gray-100">
+	<body class="bg-slate-100">
 	<header class="bg-red-200 px-1 lg:px-8 drop-shadow-sm mb-4">
 		<div class="flex justify-center align-center p-2">
 			<a href="/">
@@ -72,7 +71,7 @@ const { title, metaTags } = Astro.props;
 
 				<Image
 					class="logo hidden md:block"
-					src={logoImage}
+					src={logoImageNoText}
 					widths={[140, 180, 220]}
 					decoding="sync"
 					loading="eager"
@@ -88,7 +87,9 @@ const { title, metaTags } = Astro.props;
 	</header>
 
 	<div class="container m-auto">
-		<div class="bg-white rounded-sm mx-2 drop-shadow-sm"><slot /></div>
+		<div class="rounded-sm lg:py-5 mx-2 drop-shadow-sm">
+			<slot />
+		</div>
 	</div>
 
 	<script is:inline src="https://kit.fontawesome.com/d85d4d6f28.js" crossorigin="anonymous"></script>
