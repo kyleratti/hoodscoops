@@ -10,17 +10,17 @@
     "astro": "astro"
   },
   "devDependencies": {
-    "@rollup/plugin-yaml": "^5.0.1",
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/git": "^11.0.1",
-    "@semantic-release/github": "^12.0.11",
+    "@rollup/plugin-yaml": "^5.1.0",
+    "@semantic-release/changelog": "^8.0.0",
+    "@semantic-release/exec": "^8.0.1",
+    "@semantic-release/git": "^12.0.0",
+    "@semantic-release/github": "^13.0.2",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
-    "marked": "^18.2.1",
-    "sass": "^1.108.2",
-    "semantic-release": "^26.0.1",
+    "astro": "^7.5.5",
+    "marked": "^18.4.5",
+    "sass": "^1.109.0",
+    "semantic-release": "^26.0.3",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
