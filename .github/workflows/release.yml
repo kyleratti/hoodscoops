@@ -11,7 +11,7 @@ on:
 
 # Allow one run of this workflow per branch and cancel existing runs if triggered again
 concurrency:
-  group: jdmdepot-release-${{ github.ref }}
+  group: hoodscoops-release-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -46,5 +46,5 @@ jobs:
       - id: release_export
         run: |
           echo TAG_NAME=v${{ steps.release-app.outputs.RELEASE_VERSION_NUMBER }} >> $GITHUB_OUTPUT
-          echo FILE_NAME=jdmdepot-v${{ steps.release-app.outputs.RELEASE_VERSION_NUMBER }}.tar.gz >> $GITHUB_OUTPUT
+          echo FILE_NAME=hoodscoops-v${{ steps.release-app.outputs.RELEASE_VERSION_NUMBER }}.tar.gz >> $GITHUB_OUTPUT
           tail $GITHUB_OUTPUT

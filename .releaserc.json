@@ -20,7 +20,7 @@
     [
       "@semantic-release/exec",
       {
-        "prepareCmd": "tar -czvf jdmdepot-v${nextRelease.version}.tar.gz dist",
+        "prepareCmd": "tar -czvf hoodscoops-v${nextRelease.version}.tar.gz dist",
         "successCmd": "echo RELEASE_SUCCESS=true >> $GITHUB_OUTPUT"
       }
     ],
@@ -29,7 +29,7 @@
       {
         "assets": [
           {
-            "path": "jdmdepot-v*.tar.gz"
+            "path": "hoodscops-v*.tar.gz"
           }
         ]
       }
