@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+@source not "../../public";
+@source not "../../tools";
